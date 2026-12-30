@@ -1,4 +1,4 @@
-# WindMillQuMengAdapter-RC-spm
+# WindMillQuMengAdapter-RC
 
 RC tag `5.12.3` · Product `QuMengAdapter`.
 
