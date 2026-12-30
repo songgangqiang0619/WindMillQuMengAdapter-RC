@@ -1,20 +1,20 @@
 {
   "package": {
     "arm64_simulator": false,
-    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/28fce584c8a5222f61ae5787b01f2a7c6b7dde5b0ea18708a24733c8ecea1597/WindMillQuMengAdapter.xcframework.zip",
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/59be80bba54b47c76747ee82baed41e5c9c8d87514d569cb85f6b12c54f41f18/WindMillQuMengAdapter.xcframework.zip",
     "filename": "WindMillQuMengAdapter.xcframework.zip",
     "files": {
-      "Package.swift": "c796cdf2a4c42a70ad6f700ace0f87694bc644a30cd23abebc5c7524f33e239f",
+      "Package.swift": "8f3c59b194a2a34a6aab087dc0f609aa6056d2ac4ce7fbd23560c2eefbb1caaa",
       "Sources/QuMengAdapterSupport/Support.swift": "36fd573b777f011d65cd905d9e8b341b0404edea50c37f9a88351091b2b58dbb"
     },
     "product": "QuMengAdapter",
-    "repo": "WindMillQuMengAdapter-RC-spm",
-    "sha256": "28fce584c8a5222f61ae5787b01f2a7c6b7dde5b0ea18708a24733c8ecea1597",
-    "tag": "5.12.3",
-    "url": "https://github.com/songgangqiang0619/WindMillQuMengAdapter-RC-spm.git"
+    "repo": "WindMillQuMengAdapter-RC",
+    "sha256": "59be80bba54b47c76747ee82baed41e5c9c8d87514d569cb85f6b12c54f41f18",
+    "tag": "5.12.4",
+    "url": "https://github.com/songgangqiang0619/WindMillQuMengAdapter-RC.git"
   },
-  "plan_sha256": "dbe60f9f8710926539650e07405d1c9753ad4eb901e2c6d2350ff6a5499de35a",
+  "plan_sha256": "85f5fa325bb011bb304cc11df35a8e2c17b67c583874c8e98a0daeb0af601ab1",
   "sdk_version": "5.12.1",
-  "source_commit": "798dce52cd6521b74353ac69c985fe3240157032",
+  "source_commit": "03c1d2b9d6b4869e7c22c639b49d0db62e72f54f",
   "status": "rc"
 }

@@ -1,5 +1,5 @@
 # WindMillQuMengAdapter-RC
 
-RC tag `5.12.3` · Product `QuMengAdapter`.
+RC tag `5.12.4` · Product `QuMengAdapter`.
 
-Includes the ToBid adapter binary; pulls ToBidSDK `5.12.3` and the official ad network SDK as dependencies.
+Includes the ToBid adapter binary; pulls ToBidSDK `5.12.4` and the official ad network SDK as dependencies.
